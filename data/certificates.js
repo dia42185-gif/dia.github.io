@@ -29,6 +29,16 @@ window.PORTFOLIO_DATA = {
 
   certificates: [
     /* ---- Cybersécurité ---- */
+   {
+    "id": "analyste-junior-en-cybersecurite",
+    "title": "Analyste Junior en Cybersécurité",
+    "issuer": "forceN",
+    "type": "attestation",
+    "domain": "cyber",
+    "date": null,
+    "summary": null,
+    "file": null
+    },
     {
       id: "aws-cybersecurity-sbo",
       title: "Cybersecurity for Small Business Owners",
@@ -89,6 +99,14 @@ window.PORTFOLIO_DATA = {
       title: "Introduction to Strands Shell",
       issuer: "AWS Training & Certification",
       type: "certificat",
+      domain: "ia",
+      date: null, summary: null, file: null
+    },
+    {
+      id: "intelligence-artificielle-pour-tous",
+      title: "Intelligence Artificielle pour tous",
+      issuer: "forceN",
+      type: "attestation",
       domain: "ia",
       date: null, summary: null, file: null
     },
