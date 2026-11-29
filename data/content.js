@@ -25,7 +25,7 @@ window.SITE = {
     city: "Thiès, Sénégal",
     github: "https://dia42185-gif.github.io/dia.github.io/index.html",
     githubLabel: "dia42185-gif.github.io/dia.github.io",
-    seeking: "Stages et collaborations"
+    seeking: null
   },
 
   languages: [
@@ -56,7 +56,7 @@ window.SITE = {
       id: "club-environnement",
       role: "Secrétaire général",
       organization: "Club environnement du lycée",
-      place: null,                       // nom du lycée à compléter, ex. "Lycée de Thiès"
+      place: "Lycée Ahmadou Ndack Seck de Thiès",                       
       period: "2023 – 2024",
       note: "Année scolaire 2023-2024",
       missions: []                       // ajouter vos missions réelles, une phrase chacune
@@ -71,7 +71,7 @@ window.SITE = {
       stack: ["PHP"],
       summary: "Une application pour piloter sa formation de bout en bout : fixer des objectifs, planifier ses sessions, programmer ses révisions, tenir un journal et tenir compte des périodes de vacances.",
       modules: ["Formations", "Objectifs", "Planning", "Sessions d'apprentissage", "Révisions", "Journal", "Périodes de vacances"],
-      repo: "https://github.com/VOTRE-COMPTE/NOM-DU-DEPOT",   // ← remplacer par le vrai lien
+      repo: "https://github.com/dia42185-gif/apprentissage-app",   
       demo: null
     }
   ],
@@ -82,7 +82,7 @@ window.SITE = {
     { group: "Python et IA",        items: ["Python", "Django", "Deep learning", "Réseaux de neurones"] },
     { group: "Systèmes et réseaux", items: ["Linux", "Windows Server", "TCP/IP", "Routage", "Cisco Packet Tracer"] },
     { group: "Outils",              items: ["Git", "GitHub", "Docker"] },
-    { group: "Autres langages",     items: [{ n: "C", note: "bases systèmes" }, { n: "C#", note: "initiation, .NET" }] }
+    { group: "Autres langages",     items: [{ n: "C", note: "bases systèmes" }, { n: "C#", note: "initiation, .NET" }, { n: "Java", note: "POO en Java" }] }
   ],
 
   /* Pile applicative affichée par la scène 3D, de l'interface (haut) au réseau (bas).
@@ -95,5 +95,5 @@ window.SITE = {
     { name: "Réseau",      tech: ["TCP/IP", "Routage", "Cisco Packet Tracer"] }
   ],
 
-  interests: ["Intelligence artificielle", "Développement web", "Open source", "Réseaux informatiques", "Veille technologique", "Numérique en Afrique"]
+  interests: ["Intelligence artificielle", "Développement web", "Open source", "Réseaux informatiques", "Veille technologique"]
 };
