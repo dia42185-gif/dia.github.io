@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>CV | Abdou Latif Dia</title>
+  <title>CV — Abdou Latif Dia</title>
   <meta name="description" content="Curriculum vitæ d'Abdou Latif Dia, étudiant en Licence 2 Développement et Administration d'Applications.">
   <meta name="robots" content="index,follow">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230c1f15'/%3E%3Cpath d='M12 46h40M16 36h32M20 26h24M24 16h16' stroke='%23c4e88a' stroke-width='4'/%3E%3C/svg%3E">
@@ -22,50 +22,34 @@
 <main class="sheet" id="cv">
 
   <header class="cv-head">
-    <h1>Abdou Latif Dia</h1>
-    <p class="role">Étudiant en Licence 2 — Développement et Administration d'Applications</p>
-    <p class="contact">
-      <span>fullstackdev202@gmail.com</span>
-      <span>+221 75 446 88 32</span>
-      <span>Thiès, Sénégal</span>
-      <span>dia42185-gif.github.io/dia.github.io</span>
-    </p>
+    <h1 id="cv-name">Abdou Latif Dia</h1>
+    <p class="role" id="cv-role">Étudiant en Licence 2, Développement et Administration d'Applications</p>
+    <p class="contact" id="cv-contact"></p>
   </header>
 
   <section>
     <h2>Profil</h2>
-    <p>Étudiant en deuxième année de licence à l'Université Alioune Diop de Bambey (bac S2, 2024). Je développe en PHP et JavaScript, je travaille avec des bases de données SQL, et j'ai complété mon cursus par <span data-cert-count>12</span> certifications, attestations et badges (AWS, Cisco, Microsoft, HP LIFE, NVIDIA, forceN) en cybersécurité, cloud, réseaux et IA. Je recherche un stage.</p>
+    <p>Étudiant en deuxième année de licence à l'Université Alioune Diop de Bambey (bac S2, 2024). Je développe en PHP, Python et JavaScript, avec Laravel, Django et Angular, et je travaille avec des bases de données SQL. J'ai complété mon cursus par <span data-cert-count>12</span> certifications, attestations et badges (AWS, Cisco, Microsoft, HP LIFE, NVIDIA, forceN) en cybersécurité, cloud, réseaux et IA. Je recherche un stage.</p>
+  </section>
+
+  <section id="cv-xp-sec">
+    <h2>Expérience</h2>
+    <div id="cv-xp"></div>
   </section>
 
   <section>
     <h2>Formation</h2>
-    <div class="row"><p class="when">2026 (en cours)</p><div><p class="what">Licence 2 Développement et Administration d'Applications</p><p class="where">Université Alioune Diop de Bambey, Sénégal</p></div></div>
-    <div class="row"><p class="when">2024</p><div><p class="what">Baccalauréat, série S2</p><p class="where">Sénégal</p></div></div>
-    <div class="row"><p class="when">2021</p><div><p class="what">CFEE — Certificat de fin d'études élémentaires</p><p class="where">Sénégal</p></div></div>
+    <div id="cv-edu"></div>
   </section>
 
-  <section>
-    <h2>Projet</h2>
-    <div class="row">
-      <p class="when">Projet personnel</p>
-      <div>
-        <p class="what">Application de suivi d'apprentissage — application web locale en PHP</p>
-        <p class="where">Gestion des formations, objectifs, planning, sessions d'apprentissage, révisions, journal et périodes de vacances.</p>
-        <p class="where">Code source : <a href="https://github.com/dia42185-gif/apprentissage-app">github.com/dia42185-gif/apprentissage-app</a></p>
-      </div>
-    </div>
+  <section id="cv-pr-sec">
+    <h2>Projets</h2>
+    <div id="cv-projects"></div>
   </section>
 
   <section>
     <h2>Compétences techniques</h2>
-    <dl class="skills">
-      <div><dt>Développement web</dt><dd>HTML5, CSS3, JavaScript, PHP, Laravel, React, Next.js, Angular, Tailwind CSS</dd></div>
-      <div><dt>Bases de données</dt><dd>SQL, MySQL, PostgreSQL, modélisation</dd></div>
-      <div><dt>Python et IA</dt><dd>Python, deep learning, réseaux de neurones</dd></div>
-      <div><dt>Systèmes et réseaux</dt><dd>Linux, Windows Server, TCP/IP, routage, Cisco Packet Tracer</dd></div>
-      <div><dt>Outils</dt><dd>Git, GitHub, Docker</dd></div>
-      <div><dt>Autres langages</dt><dd>Language C, C# (initiation, .NET)</dd></div>
-    </dl>
+    <dl class="skills" id="cv-skills"></dl>
   </section>
 
   <section>
@@ -76,15 +60,16 @@
   <section class="two">
     <div>
       <h2>Langues</h2>
-      <p>français (natif), anglais (intermediare).</p>
+      <p id="cv-langs"></p>
     </div>
     <div>
       <h2>Centres d'intérêt</h2>
-      <p>Intelligence artificielle, développement web, open source, réseaux informatiques, veille technologique, cybersecurite.</p>
+      <p id="cv-interests"></p>
     </div>
   </section>
 </main>
 
+<script src="data/content.js"></script>
 <script src="data/certificates.js"></script>
 <script src="assets/js/cv.js"></script>
 </body>

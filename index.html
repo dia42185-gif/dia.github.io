@@ -5,10 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Abdou Latif Dia — Étudiant en développement et administration d'applications</title>
   <meta name="description" content="Abdou Latif Dia, étudiant en Licence 2 Développement et Administration d'Applications à l'Université Alioune Diop de Bambey. Développement web en PHP, bases de données, cybersécurité, cloud et réseaux. À la recherche d'un stage.">
-  <meta name="theme-color" content="#0c1f15">
+  <meta name="theme-color" content="#0a1b11">
   <meta name="author" content="Abdou Latif Dia">
 
-  <!-- Open Graph / réseaux sociaux -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:title" content="Abdou Latif Dia — Développement web, cybersécurité, cloud">
@@ -16,11 +15,14 @@
   <!-- À ajouter une fois l'image créée (1200×630) : <meta property="og:image" content="https://VOTRE-URL/assets/og.jpg"> -->
   <meta name="twitter:card" content="summary">
 
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230c1f15'/%3E%3Cpath d='M12 46h40M16 36h32M20 26h24M24 16h16' stroke='%23c4e88a' stroke-width='4'/%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230a1b11'/%3E%3Cpath d='M12 46h40M16 36h32M20 26h24M24 16h16' stroke='%23c4e88a' stroke-width='4'/%3E%3C/svg%3E">
   <link rel="preload" href="assets/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/instrument-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/main.css">
-  <script>document.documentElement.classList.add('js')</script>
+  <script>
+    document.documentElement.classList.add('js');
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('rm');
+  </script>
 
   <script type="application/ld+json">
   {
@@ -31,21 +33,27 @@
     "email": "mailto:fullstackdev202@gmail.com",
     "address": { "@type": "PostalAddress", "addressLocality": "Thiès", "addressCountry": "SN" },
     "alumniOf": { "@type": "CollegeOrUniversity", "name": "Université Alioune Diop de Bambey" },
-    "knowsAbout": ["PHP", "JavaScript", "SQL", "Python", "Cybersécurité", "Cloud", "Réseaux informatiques"],
+    "knowsAbout": ["PHP", "Laravel", "Django", "Angular", "JavaScript", "SQL", "Python", "Cybersécurité", "Cloud", "Réseaux informatiques"],
+    "knowsLanguage": ["fr", "en"],
     "sameAs": ["https://dia42185-gif.github.io/dia.github.io/index.html"]
   }
   </script>
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<canvas class="scene" id="scene" aria-hidden="true"></canvas>
+<aside class="legend mono" id="legend" aria-hidden="true"></aside>
+<p class="caption mono" id="caption" aria-hidden="true"><b id="cap-n">01</b><span id="cap-t">accueil</span></p>
 
 <header class="site-header" id="top">
   <div class="wrap">
-    <a class="brand" href="#contenu" aria-label="Abdou Latif Dia, retour en haut">Abdou Latif <i>Dia</i></a>
+    <a class="brand" href="#top" aria-label="Abdou Latif Dia, retour en haut">Abdou Latif <span>Dia</span></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav class="nav" id="nav" aria-label="Navigation principale">
       <a href="#parcours">Parcours</a>
-      <a href="#projet">Projet</a>
+      <a href="#experience">Expérience</a>
+      <a href="#projets">Projets</a>
       <a href="#competences">Compétences</a>
       <a href="#certifications">Certifications</a>
       <a href="#formation">Formation</a>
@@ -54,124 +62,81 @@
     </nav>
   </div>
 </header>
+<div class="nav-backdrop" id="backdrop" aria-hidden="true"></div>
 
 <main id="contenu">
 
-  <!-- ===== HERO ===== -->
-  <section class="hero" aria-labelledby="titre-hero">
+  <!-- ===== ACCUEIL ===== -->
+  <section class="hero scene-sec" data-scene="hero" data-label="accueil" aria-labelledby="titre-hero">
     <div class="wrap">
-      <div class="hero-grid">
-        <div>
-          <h1 class="hero-name" id="titre-hero">Abdou Latif <span class="l2">Dia</span></h1>
-          <p class="hero-lead">
-            Étudiant en <strong>deuxième année de licence</strong> à l'Université Alioune Diop de Bambey.
-            Je développe en PHP avec des bases de données derrière, et j'ajoute à mon cursus des certifications
-            en cybersécurité, cloud, réseaux et IA. Je cherche un <strong>stage</strong> pour mettre tout cela en pratique.
-          </p>
-          <div class="hero-actions">
-            <a class="btn" href="#projet">Voir mon projet <span aria-hidden="true">↓</span></a>
-            <a class="link-arrow" href="cv.html">Consulter mon CV</a>
-          </div>
-        </div>
-
-        <!-- Les strates : formation, pratique, certifications, ouverture -->
-        <div class="strata" role="img" aria-label="Quatre couches empilées représentant le parcours : bases, pratique, certifications, projets">
-          <div class="stage" id="stage" aria-hidden="true">
-            <div class="plate"><span>01 bases</span></div>
-            <div class="plate"><span>02 pratique</span></div>
-            <div class="plate"><span>03 certifications</span></div>
-            <div class="plate"><span>04 projets</span></div>
-          </div>
-        </div>
+      <h1 class="hero-name" id="titre-hero">Abdou Latif <span>Dia</span></h1>
+      <p class="hero-lead">
+        Étudiant en <strong>deuxième année de licence</strong> à l'Université Alioune Diop de Bambey.
+        Je développe en PHP avec des bases de données derrière, et j'ajoute à mon cursus des certifications
+        en cybersécurité, cloud, réseaux et IA. Je cherche un <strong>stage</strong> pour mettre tout cela en pratique.
+      </p>
+      <div class="hero-actions">
+        <a class="btn" href="#projets">Voir mes projets <span aria-hidden="true">↓</span></a>
+        <a class="link-arrow" href="cv.html">Consulter mon CV</a>
       </div>
-
-      <div class="hero-foot mono">
-        <span>Thiès, Sénégal</span>
-        <span>Licence 2 · Développement et Administration d'Applications</span>
-        <span>Recherche un stage</span>
-      </div>
+      <p class="hero-foot mono"><span>Thiès, Sénégal</span><span>Licence 2 à l'UAD Bambey</span><span>Recherche un stage</span></p>
     </div>
   </section>
 
   <!-- ===== PARCOURS ===== -->
-  <section class="section parcours" id="parcours" aria-labelledby="t-parcours">
+  <section class="section scene-sec" id="parcours" data-scene="parcours" data-label="parcours" aria-labelledby="t-parcours">
     <div class="wrap">
       <div class="section-head">
-        <p class="eyebrow">01 — Parcours</p>
-        <h2 class="h2" id="t-parcours"><span class="mask"><span>Une formation</span></span><span class="mask"><span>et des <em>couches</em> en plus.</span></span></h2>
+        <p class="eyebrow">01 · parcours</p>
+        <h2 class="h2" id="t-parcours"><span class="mask"><span>Une formation,</span></span><span class="mask"><span>des <em>couches</em> en plus.</span></span></h2>
       </div>
-      <div class="parcours-grid">
-        <div data-rise>
-          <p class="lead">J'ai passé un <em>bac S2</em> en 2024, puis rejoint la licence Développement et Administration d'Applications à Bambey. Le cursus couvre la programmation, les bases de données, l'administration système et les réseaux.</p>
-          <p class="lead">En parallèle, je passe des formations courtes chez <em>AWS, Cisco, Microsoft, HP LIFE, NVIDIA</em> et forceN, pour élargir ce socle vers la cybersécurité, le cloud et la data.</p>
-          <p class="lead">Je veux mettre ces compétences au service du <em>numérique en Afrique</em>.</p>
-        </div>
-        <dl class="facts" data-rise>
-          <div><dt>Formation en cours</dt><dd>Licence 2, Développement et Administration d'Applications</dd></div>
-          <div><dt>Établissement</dt><dd>Université Alioune Diop de Bambey</dd></div>
-          <div><dt>Langues</dt><dd>Wolof (natif), français (courant), anglais (scolaire)</dd></div>
-          <div><dt>Recherche</dt><dd>Stages et collaborations</dd></div>
-        </dl>
+      <div data-rise>
+        <p class="lead">Bac S2 en 2024, puis la licence Développement et Administration d'Applications à Bambey : programmation, bases de données, administration système et réseaux.</p>
+        <p class="lead">En parallèle, je passe des formations courtes chez <em>AWS, Cisco, Microsoft, HP LIFE, NVIDIA</em> et forceN pour élargir ce socle vers la cybersécurité, le cloud et la data.</p>
+        <p class="lead">Au lycée, j'ai été <em>secrétaire général du club environnement</em>. Aujourd'hui, je veux mettre mes compétences au service du numérique en Afrique.</p>
       </div>
+      <dl class="facts" id="facts" data-rise></dl>
     </div>
   </section>
 
-  <!-- ===== PROJET ===== -->
-  <section class="section projet" id="projet" aria-labelledby="t-projet">
+  <!-- ===== EXPÉRIENCE ===== -->
+  <section class="section scene-sec" id="experience" data-scene="experience" data-label="expérience" aria-labelledby="t-xp">
     <div class="wrap">
       <div class="section-head">
-        <p class="eyebrow">02 — Projet</p>
-        <h2 class="h2" id="t-projet"><span class="mask"><span>Organiser</span></span><span class="mask"><span>son <em>apprentissage.</em></span></span></h2>
+        <p class="eyebrow">02 · expérience</p>
+        <h2 class="h2" id="t-xp"><span class="mask"><span>Là où j'ai</span></span><span class="mask"><span><em>pris des responsabilités.</em></span></span></h2>
       </div>
-      <div class="projet-grid">
-        <div data-rise>
-          <h3>Application de suivi d'apprentissage</h3>
-          <p class="kind mono">Application web locale · PHP</p>
-          <p class="desc">Une application pour piloter sa formation de bout en bout : fixer des objectifs, planifier ses sessions, programmer ses révisions, tenir un journal et prendre en compte les périodes de vacances.</p>
-          <p class="repo">
-            <!-- ▼ REMPLACER par l'adresse réelle du dépôt GitHub du projet -->
-            <a class="btn" href="https://github.com/dia42185-gif/apprentissage-app" target="_blank" rel="noopener">Code source sur GitHub <span aria-hidden="true">↗</span></a>
-          </p>
-        </div>
-        <div data-rise>
-          <p class="modules-label">Ce que l'application gère</p>
-          <ol class="modules">
-            <li>Formations</li>
-            <li>Objectifs</li>
-            <li>Planning</li>
-            <li>Sessions d'apprentissage</li>
-            <li>Révisions</li>
-            <li>Journal</li>
-            <li>Périodes de vacances</li>
-          </ol>
-        </div>
+      <div id="xp-list"></div>
+    </div>
+  </section>
+
+  <!-- ===== PROJETS ===== -->
+  <section class="section scene-sec" id="projets" data-scene="projets" data-label="projets" aria-labelledby="t-projets">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">03 · projets</p>
+        <h2 class="h2" id="t-projets"><span class="mask"><span>Mes</span></span><span class="mask"><span><em>projets.</em></span></span></h2>
       </div>
+      <div id="projects-list"></div>
     </div>
   </section>
 
   <!-- ===== COMPÉTENCES ===== -->
-  <section class="section competences" id="competences" aria-labelledby="t-comp">
+  <section class="section scene-sec" id="competences" data-scene="competences" data-label="compétences" aria-labelledby="t-comp">
     <div class="wrap">
       <div class="section-head">
-        <p class="eyebrow">03 — Compétences</p>
+        <p class="eyebrow">04 · compétences</p>
         <h2 class="h2" id="t-comp"><span class="mask"><span>Ce que j'utilise,</span></span><span class="mask"><span>par <em>domaine.</em></span></span></h2>
       </div>
-      <dl class="skills" data-rise>
-        <div><dt>Développement web</dt><dd>HTML5<span class="sep">/</span>CSS3<span class="sep">/</span>JavaScript<span class="sep">/</span>PHP<span class="sep">/</span>Laravel<span class="sep">/</span>React<span class="sep">/</span>Next.js<span class="sep">/</span>Angular<span class="sep">/</span>Tailwind CSS</dd></div>
-        <div><dt>Bases de données</dt><dd>SQL<span class="sep">/</span>MySQL<span class="sep">/</span>PostgreSQL<span class="sep">/</span>modélisation</dd></div>
-        <div><dt>Python et IA</dt><dd>Python<span class="sep">/</span>deep learning<span class="sep">/</span>réseaux de neurones</dd></div>
-        <div><dt>Systèmes et réseaux</dt><dd>Linux<span class="sep">/</span>Windows Server<span class="sep">/</span>TCP/IP<span class="sep">/</span>routage<span class="sep">/</span>Cisco Packet Tracer</dd></div>
-        <div><dt>Outils</dt><dd>Git<span class="sep">/</span>GitHub<span class="sep">/</span>Docker</dd></div>
-        <div><dt>Autres langages</dt><dd>Language C<span class="sep">/</span>C#<i>(initiation, .NET)</i></dd></div>
-      </dl>
+      <dl class="skills" id="skills-list" data-rise></dl>
     </div>
   </section>
 
-  <!-- ===== CERTIFICATIONS ===== -->
-  <section class="section certs on-paper" id="certifications" aria-labelledby="t-cert">
+  <!-- ===== CERTIFICATIONS (pleine largeur, la scène est masquée) ===== -->
+  <section class="section certs on-paper" id="certifications" data-scene="certifications" data-label="certifications" data-opaque aria-labelledby="t-cert">
     <div class="wrap">
       <div class="section-head">
-        <p class="eyebrow">04 — Certifications</p>
+        <p class="eyebrow">05 · certifications</p>
         <h2 class="h2" id="t-cert"><span class="mask"><span>Registre des</span></span><span class="mask"><span><em>certifications.</em></span></span></h2>
       </div>
       <div class="cert-intro-row">
@@ -179,44 +144,31 @@
         <p class="certs-intro" data-rise>Certificats de réussite, attestations et badges, classés par domaine. Chaque entrée reprend l'intitulé et l'organisme tels qu'ils figurent sur le document ; l'original est consultable lorsqu'il est joint.</p>
       </div>
       <div id="cert-groups"></div>
-      <noscript><p class="certs-intro">Activez JavaScript pour afficher le registre des certifications, ou consultez le <a href="cv.html">CV</a>.</p></noscript>
+      <noscript><p class="certs-intro">Activez JavaScript pour afficher le registre, ou consultez le <a href="cv.html">CV</a>.</p></noscript>
     </div>
   </section>
 
   <!-- ===== FORMATION ===== -->
-  <section class="section formation" id="formation" aria-labelledby="t-form">
+  <section class="section scene-sec" id="formation" data-scene="formation" data-label="formation" aria-labelledby="t-form">
     <div class="wrap">
       <div class="section-head">
-        <p class="eyebrow">05 — Formation</p>
+        <p class="eyebrow">06 · formation</p>
         <h2 class="h2" id="t-form"><span class="mask"><span>Parcours</span></span><span class="mask"><span><em>académique.</em></span></span></h2>
       </div>
-      <ol class="edu">
-        <li data-rise>
-          <p class="yr">2026<small>en cours</small></p>
-          <div><p class="dg">Licence 2 — Développement et Administration d'Applications</p><p class="pl">Université Alioune Diop de Bambey, Sénégal</p></div>
-        </li>
-        <li data-rise>
-          <p class="yr">2024</p>
-          <div><p class="dg">Baccalauréat, série S2</p><p class="pl">Sénégal</p></div>
-        </li>
-        <li data-rise>
-          <p class="yr">2021</p>
-          <div><p class="dg">CFEE — Certificat de fin d'études élémentaires</p><p class="pl">Sénégal</p></div>
-        </li>
-      </ol>
+      <ol class="edu" id="edu-list"></ol>
     </div>
   </section>
 
   <!-- ===== CONTACT ===== -->
-  <section class="contact" id="contact" aria-labelledby="t-contact">
+  <section class="contact" id="contact" data-scene="contact" data-label="contact" data-opaque aria-labelledby="t-contact">
     <div class="wrap">
-      <p class="eyebrow">06 — Contact</p>
+      <p class="eyebrow">07 · contact</p>
       <h2 id="t-contact" style="margin-top:1rem">Un stage, un projet, <em>une question&nbsp;?</em></h2>
-      <a class="mail" href="mailto:fullstackdev202@gmail.com">fullstackdev202@gmail.com</a>
+      <a class="mail" id="mail" href="mailto:fullstackdev202@gmail.com">fullstackdev202@gmail.com</a>
       <div class="contact-links">
         <a href="cv.html">Consulter le CV</a>
         <a href="assets/cv-abdou-latif-dia.pdf" download>Télécharger le CV (PDF)</a>
-        <a href="https://github.com/dia42185-gif" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="https://dia42185-gif.github.io/dia.github.io/index.html" target="_blank" rel="noopener">GitHub ↗</a>
       </div>
       <div class="legal">
         <span>© <span id="year">2026</span> Abdou Latif Dia</span>
@@ -226,7 +178,9 @@
   </section>
 </main>
 
+<script src="data/content.js"></script>
 <script src="data/certificates.js"></script>
 <script src="assets/js/main.js" defer></script>
+<script src="assets/js/scene.js" defer></script>
 </body>
 </html>
