@@ -24,7 +24,8 @@ window.PORTFOLIO_DATA = {
     { key: "cyber",  label: "Cybersécurité" },
     { key: "ia",     label: "IA et données" },
     { key: "cloud",  label: "Cloud, réseaux et systèmes" },
-    { key: "dev",    label: "Développement et entrepreneuriat numérique" }
+    { key: "dev",    label: "Développement et entrepreneuriat numérique" },
+    { key: "environment", label: "Environnement et développement durable" },
   ],
 
   certificates: [
@@ -154,6 +155,31 @@ window.PORTFOLIO_DATA = {
       type: "attestation",
       domain: "dev",
       date: null, summary: null, file: null
-    }
+    },
+     /* ---- DROIT ET PROTECTION DE L'ENVIRONNEMENT ---- */
+    {
+     id: "droit-protection-environnement",
+     title: "Droit et protection de l'environnement",
+     issuer: "IFDD (organe subsidiaire de l'OIF) et Université Senghor",
+     program: "Formation en ligne ouverte et massive (CLOM) — Session 2024",
+     type: "attestation",
+     domain: "environment",
+     date: "2024-05",
+     summary: "Formation suivie et validée portant sur l'introduction au droit de l'environnement, les principes fondamentaux et les outils de protection de l'environnement, leur application aux secteurs de développement, les mécanismes de mise en œuvre ainsi que les menaces globales et le droit international de l'environnement.",
+     file: null
+    },
+   
+     /* ---- FORMATION SUR LE CHANGEMENT CLIMATIQUE ---- */
+    {
+     id: "formation-changement-climatique-thies-vert",
+     title: "Formation sur le changement climatique",
+     issuer: "LVIA — Association Internationale des Volontaires Laïcs",
+     program: "Projet Thiès Vert",
+     type: "attestation",
+     domain: "environment",
+     date: "2024-06",
+     summary: "Formation portant sur le reboisement et la séquestration du carbone, le changement climatique, l'économie circulaire et les techniques de compostage (théorie et pratique). Participation également à un atelier de formation en photographie.",
+     file: null
+    },
   ]
 };
