@@ -33,7 +33,7 @@ window.PORTFOLIO_DATA = {
    {
     "id": "analyste-junior-en-cybersecurite",
     "title": "Analyste Junior en Cybersécurité",
-    "issuer": "forceN",
+    "issuer": " FORCE-N",
     "type": "attestation",
     "domain": "cyber",
     "date": null,
@@ -106,7 +106,7 @@ window.PORTFOLIO_DATA = {
     {
       id: "intelligence-artificielle-pour-tous",
       title: "Intelligence Artificielle pour tous",
-      issuer: "forceN",
+      issuer: " FORCE-N",
       type: "attestation",
       domain: "ia",
       date: null, summary: null, file: null
@@ -151,7 +151,7 @@ window.PORTFOLIO_DATA = {
     {
       id: "forcen-entrepreneuriat",
       title: "Acculturation à l'entrepreneuriat numérique",
-      issuer: "forceN",
+      issuer: " FORCE-N",
       type: "attestation",
       domain: "dev",
       date: null, summary: null, file: null
