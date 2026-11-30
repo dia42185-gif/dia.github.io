@@ -41,7 +41,7 @@ window.SITE = {
     },
     {
       period: "2024", note: null,
-      title: "Baccalauréat, série S2",
+      title: "Baccalauréat, série S2 (Sciences expérimentales)",
       place: "Sénégal"
     },
     {
