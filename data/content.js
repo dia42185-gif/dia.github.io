@@ -18,7 +18,7 @@
 window.SITE = {
 
   person: {
-    name: "Abdou Latif Dia",
+    name: "Abdou Latif DIA",
     role: "Étudiant en Licence 2, Développement et Administration d'Applications",
     email: "fullstackdev202@gmail.com",
     phone: "+221 75 446 88 32",
