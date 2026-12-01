@@ -115,7 +115,7 @@
       if (!items.length) return;
       var group = el("div", "cert-group");
       var h3 = el("h3", null, dom.label);
-      h3.appendChild(el("small", null, items.length + (items.length > 1 ? " documents" : " document")));
+      // h3.appendChild(el("small", null, items.length + (items.length > 1 ? " documents" : " document")));
       group.appendChild(h3);
       var ul = el("ul", "cert-list");
       items.forEach(function (c) {
