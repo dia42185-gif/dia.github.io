@@ -111,6 +111,17 @@ window.PORTFOLIO_DATA = {
       domain: "ia",
       date: null, summary: null, file: null
     },
+    {
+     id: "what-are-transformers-ibm",
+     title: "What are Transformers?",
+     issuer: "IBM",
+     program: "IBM SkillsBuild",
+     type: "attestation",
+     domain: "ia",
+     date: null,
+     summary: null,
+     file: null
+    },
 
     /* ---- Cloud, réseaux et systèmes ---- */
     {
@@ -147,6 +158,17 @@ window.PORTFOLIO_DATA = {
       type: "badge",
       domain: "dev",
       date: null, summary: null, file: null
+    },
+    {
+     id: "what-is-open-source-ibm",
+     title: "What is open source?",
+     issuer: "IBM",
+     program: "IBM SkillsBuild",
+     type: "attestation",
+     domain: "dev",
+     date: null,
+     summary: "Certificat de fin de formation pour la réalisation de What is open source?.",
+     file: null
     },
     {
       id: "forcen-entrepreneuriat",
